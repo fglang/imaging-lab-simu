@@ -101,6 +101,7 @@ def walsh_sens_2d(yn, norm=True, show_Filter=False):
         recon += imag
 
     # normalization proposed in the abstract by Griswold et al.
+    # Griswold, Mark A., et al. "The use of an adaptive reconstruction for array coil sensitivity mapping and intensity normalization." Proceedings of the 10th Scientific Meeting ISMRM (pp. 2410-2410).
     # if norm:
     #     recon = recon * np.squeeze(sum(abs(cmap)))**2
 
